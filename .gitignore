@@ -1,0 +1,31 @@
+# CMake build directories
+build/
+cmake-build-*/
+out/
+
+# IDE
+.vscode/
+.idea/
+*.user
+*.sln
+*.vcxproj*
+CMakeSettings.json
+.cache/
+
+# Compiled objects
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dll
+*.dylib
+*.exe
+
+# macOS
+.DS_Store
+
+# Misc
+*.bak
+*.swp
+*~

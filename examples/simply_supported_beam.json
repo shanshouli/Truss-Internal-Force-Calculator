@@ -1,0 +1,24 @@
+{
+  "section": {
+    "E": 200000,
+    "A": 0.01,
+    "I": 0.0001
+  },
+  "nodes": [
+    { "id": 1, "x": 0.0, "y": 0.0 },
+    { "id": 2, "x": 2.0, "y": 0.0 },
+    { "id": 3, "x": 4.0, "y": 0.0 }
+  ],
+  "elements": [
+    { "id": 1, "node_i": 1, "node_j": 2 },
+    { "id": 2, "node_i": 2, "node_j": 3 }
+  ],
+  "boundary_conditions": [
+    { "node_id": 1, "fix_x": true,  "fix_y": true,  "fix_theta": false },
+    { "node_id": 3, "fix_x": false, "fix_y": true,  "fix_theta": false }
+  ],
+  "nodal_loads": [
+    { "node_id": 2, "Px": 0, "Py": -10, "M": 0 }
+  ],
+  "member_loads": []
+}
