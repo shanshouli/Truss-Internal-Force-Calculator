@@ -231,6 +231,18 @@ The core algorithm (element stiffness formulation, penalty BCs, Gaussian elimina
 - Member loads are converted to equivalent nodal loads. The results do not currently include the superposition of fixed-end forces for element-level SFD/BMD recovery.
 - No undo/redo in the GUI.
 
+## Acknowledgments
+
+This project is based on the course project from:
+
+> **Matrix Analysis of Structures and Programming**
+> East China Jiaotong University
+> Instructor: **Prof. Weijin Zhang**
+
+The original VC6/MFC implementation (circa 2005) demonstrated the direct
+stiffness method for 2D frame analysis. This v2.0 rewrite modernizes the
+codebase while preserving the core algorithm faithfully.
+
 ## License
 
 Academic / educational use. Original algorithm circa 2005, modernized 2026.
